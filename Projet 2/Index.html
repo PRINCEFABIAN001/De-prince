@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <metta name="viewport" content="width=device-width,initial-scale=1.0">
+            <title>GODDY ATOMOBILE COMPANY</title>
+            
+            <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <h2>car search</h2>
+    <input type="text"
+        id="searchinput"
+        placeholder="search cars.........................">
+        <button
+        onclick="searchcar()">search</button>
+        <p id="result"></p>
+    <section id="about"></section>
+<header class="header">
+    <h1>Best Deal On Car's</h1>
+   <p> <img src="images (10).jpeg" class="logo" width="200"> </p>
+    <h1>GODDY AUTOS</h1>
+    <nav><ul>
+        <l1>
+            <a href="Index.html">home</a>
+            </l1>
+            </ul>
+            <ul>
+                <l1>
+            <a href="about.html">about</a>
+            </l1>
+            </ul>
+            <ul>
+                <l1>
+            <a href="Index.html">car detail</a>
+            </l1>
+            </ul>
+            <ul>
+                <l1>
+            <a href="about.html">services</a>
+            </l1>
+            </ul>
+    </nav>
+</header>
+<section class="hero">
+    <h2>Buy & Sell Qulity Car's</h2>
+    <p>Best affordable and luxury car's in nigeria</p>
+    <button onclick="showmessage()">Explore Now</button>
+</section>
+
+<section id="car's"
+class="section">
+<h2>Our car's</h2>
+<a href="car1.html">Mercedes Benz</a><br><br>
+<a href="car2.html">honda</a><br><br>
+<div class="car-container"> 
+
+    <div class="car-card">
+             <h3>Mercedes maybach</h3>
+              <a href="car1.html">
+ <img src="images (10).jpeg" class="logo" width="200">
+ </a>
+ <p>10,000 000</p>
+ </div>
+ <div class="car-card">
+    <h3>Mercedes E350</h3>
+     <a href="car1.html">
+   <img src="images (12).jpeg" class="logo" width="200">
+   </a>
+      <p>15,000 000</p>
+</div>
+<div class="car-card">
+                <h3>Honda </h3>
+                 <a href="car2.html">
+             <img src="images (14).jpeg" class="logo" width="200">
+            </a>
+               <p>12,000,000</p>
+         <img src="images (15).jpeg" class="logo" width="150">
+         <p>10,000,000</p>
+   
+    
+          </div>
+         <div class="car-card">
+          <h3>Toyota Camry</h3>
+          <a href="car3.html">
+    <img src="images (7).jpeg" class="logo" width="200">
+    </a>
+    <p>20,000,000</p>
+    <a href="car3.html">
+  <img src="images (8).jpeg" class="logo" width="200">
+  </a>
+    <p>15,000,000</p>
+  </div>
+      </div>
+    </section>
+    
+<footer>
+    <h3>Follow Goddy Automobile</h3>
+    <div class="social-icons">
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Youtube</a>
+        <a href="#">Instagram</a>
+    </div>
+    <hr>
+    <p>@ 1880 Goddy Automobile Company</p>
+    <div class="Footer-link">
+        <a href="#">Site Map</a>
+        <a href="#">Contact Us</a>
+
+        <a href="#">Terms & Conditions
+            <a href="#">Privacy Policy</a>
+        </a>
+    </div>
+    <div class="scrolling-text">
+    <p>welcome to my Automobile Company</p>
+   </div>
+</footer>
+   <script src="script.js">
+    functionsearchcar() 
+        letinput =
+        document.getElementById("searchinput").value.tolowercase();
+        letcars = ["Toyota Camry","Mecedies Benz","Honda",];
+        if (cars.includes(input)) {
+            document.getElementById("result").
+            innerHTML = "CAR FOUND: "+ input; 
+        }  else {
+            document.getElementById("result").
+            innerHTML="CAR NOT FOUND";
+        }
+ </script>
+</body>
+   </head>
+</section>

@@ -1,0 +1,114 @@
+body{
+    margin: 0%;
+    font-family: Arial,sans-serif;
+    background: #898989;
+}
+header{
+    background-image: url("images\ \(10\).jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+
+
+    background: black;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+nav {
+    display: flex;
+    justify-items: center;
+    gap: 30px;
+}
+nav a {
+    color: white;
+    text-orientation: none;
+    font-size: 18px;
+    margin: 0 15px;
+}
+#about{
+    background: #434343;
+    color: blueviolet;
+    padding: 40px;
+    text-align: center;
+}
+.hero {
+    background: url('http://via.placeholder.com/1200*400') center/cover;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+.hero button{
+padding: 10px 20px;
+background: orange;
+border: none;
+cursor: pointer;
+}
+.section {
+    padding: 40px;
+    text-align: left;
+}
+.car-container {
+    display:flow-root;
+    margin-left: 0;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.car-card{
+    background: white;
+    padding: 10px;
+    width: 250px;
+    border-radius: 10px;
+}
+form{
+    display:flexbox;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+form input, form textarea{
+    margin: 5px;
+    padding: 10px;
+    align-items:end;
+}
+form button{
+    background: green;
+    color:black;
+    border: none;
+    padding: 10px;
+}
+footer{
+    background: black;
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+footer{
+    background: white;
+    padding: black;
+    text-align: left;
+}
+footer h3{
+    margin-bottom: 10px;
+}
+.social-icons a {
+    margin: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.footer-link {
+    margin-top: 15px;
+}
+.footer-links a {
+    display: block;
+    margin: 15px;
+    color: gray;
+    text-decoration: none;
+}
+.footer-links a:hover{
+    color: black;
+}
